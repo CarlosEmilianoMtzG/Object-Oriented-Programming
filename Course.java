@@ -44,4 +44,18 @@ public class Course {
         return maxGrade;
     }
 
+    // Getter para courseName
+    public String getCourseName() {
+        return courseName;
+    }
+
+    // Getter para professorName
+    public String getProfessorName() {
+        return professorName;
+    }
+
+    // Getter para year
+    public int getYear() {
+        return year;
+    }
 }

@@ -4,8 +4,8 @@ public class Student {
     int registration;
     int grade;
     int year;
-    
-   //onstructor con nombre y apellido
+
+    // Constructor con nombre y apellido
     public Student(String firstName, String lastName) {
         this.firstName = firstName;
         this.lastName = lastName;
@@ -14,7 +14,7 @@ public class Student {
         this.year = 1;
     }
 
-    //Constructor con todos los parametros
+    // Constructor con todos los parámetros
     public Student(String firstName, String lastName, int registration, int grade, int year) {
         this.firstName = firstName;
         this.lastName = lastName;
@@ -23,7 +23,7 @@ public class Student {
         this.year = year;
     }
 
-    //Constructor  con nombre apellido matriula y año
+    // Constructor con nombre, apellido, matrícula y año
     public Student(String firstName, String lastName, int registration, int year) {
         this.firstName = firstName;
         this.lastName = lastName;
@@ -45,6 +45,16 @@ public class Student {
             year = year + 1;
             System.out.println("Congratulations");
         }
-        return 0;
+        return year;
+    }
+
+    // Getter para grade
+    public int getGrade() {
+        return grade;
+    }
+
+    // Setter para grade
+    public void setGrade(int grade) {
+        this.grade = grade;
     }
 }
